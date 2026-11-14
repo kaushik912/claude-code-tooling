@@ -3,5 +3,7 @@
   "context7": "claude mcp add -s project context7 --transport http https://mcp.context7.com/mcp",
   "mysql": "claude mcp add -s project mysql -e MYSQL_HOST=localhost -e MYSQL_PORT=3306 -e MYSQL_USER=root -e MYSQL_PASS='${MYSQL_PWD}' -e MYSQL_DB=<your_db> -- npx -y @benborla29/mcp-server-mysql",
   "codebase-memory-mcp": "claude mcp add -s project codebase-memory-mcp -e CBM_ALLOWED_ROOT=$(pwd) -- /home/kaush/.local/bin/codebase-memory-mcp",
-  "github": "claude mcp add github -s project -- java -jar /home/kaush/github_projs/enterprise-repos/gh_mcp_server/build/libs/gh_mcp_server.jar"
+  "github": "claude mcp add github -s project -- java -jar /home/kaush/github_projs/enterprise-repos/gh_mcp_server/build/libs/gh_mcp_server.jar",
+  "debugmcp": "claude mcp add -s project debugmcp --transport http http://localhost:3001/mcp",
+  "debugmcp-cli": "claude mcp add -s project debugmcp-cli -- npx debugmcp serve --stdio"
 }
